@@ -1,4 +1,4 @@
-# zeronine
+# zeronine.-exe
 <h1 align="center">👾 ZeroAnto</h1>
 <h3 align="center">CSE Student @ USW | Learning Full-Stack Development</h3>
 
